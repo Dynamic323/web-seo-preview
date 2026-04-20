@@ -33,8 +33,10 @@ const data = await fetchMetadata("https://example.com");
 console.log(data);    
 
 
-## Output
+````
 
+## Output
+```json
 {
   "title": "Example",
   "description": "Example site",
