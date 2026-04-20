@@ -35,4 +35,11 @@ console.log(data);
 
 ## Output
 
-
+{
+  "title": "Example",
+  "description": "Example site",
+  "keywords": ["seo", "web"],
+  "headings": ["Hello", "About"],
+  "topWords": ["example", "site"],
+  "url": "https://example.com"
+}
